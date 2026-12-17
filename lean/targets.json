@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011616-C70C-SubpolynomialColoringForThreeColorsInFourTermProgressions",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "db2375b1df18f7b12cfc71221cc9f06e6cad7ce7d79929eaea416660ddfc7240",
+      "source": {
+        "revision": "1a12e124a7ce7dad233a9d6cac6f75ff60cf55e8",
+        "path": "README.md",
+        "sha256": "4481b97f6274928e3094c2038860b584e4d8936d4fa50342905be301db5401eb",
+        "authors": [
+          "Mingyang Deng",
+          "Jonathan Tidor",
+          "Yufei Zhao"
+        ],
+        "locator": "Deng–Tidor–Zhao, arXiv:2307.06914v2, Section 1.1, Conjecture 1.6 and its preceding definition, PDF p. 2. Equivalence uses Shi–Dong, arXiv:2607.20752v2, Section 5, Lemmas 5.1–5.3.",
+        "prior_credit": "Paul Erdős recorded the original estimation problem and credited joint investigation with Freud. Deng, Tidor and Zhao proposed the symmetric-coloring conjecture. Zach Hunter observed the reduction via product colorings. Ruizhe Shi and Yiqi Dong supplied the pattern-elimination lemmas and a partial upper bound."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a positive integer $N$, let $h(N)$ be the least $k$ for which $\\{1,\\ldots,N\\}$ admits a coloring with at most $k$ colors such that every four-term arithmetic progression in the interval uses at least three distinct colors.\n\nIs $h(N)=N^{o(1)}$ as $N\\to\\infty$? Equivalently, for every real $\\varepsilon>0$, is $h(N)\\le N^\\varepsilon$ for all sufficiently large $N$?",
+          "title": "Can subpolynomially many colors give every four-term progression at least three colors?",
+          "value": "The target states a precise growth conjecture for the minimum color threshold and makes explicit that every nontrivial four-term progression must use at least three different colors."
+        },
+        "zh": {
+          "statement": "对每个正整数 $N$，记 $h(N)$ 为满足下述条件的最小整数 $k$。可以用至多 $k$ 种颜色给 $\\{1,\\ldots,N\\}$ 染色，使区间内每个四项等差数列都出现至少三种不同颜色。\n\n当 $N\\to\\infty$ 时，是否有 $h(N)=N^{o(1)}$？等价地，对每个实数 $\\varepsilon>0$，是否对所有充分大的 $N$ 都有 $h(N)\\le N^\\varepsilon$？",
+          "title": "能否用次多项式种颜色使每个四项等差数列至少出现三色",
+          "value": "目标明确给出最少颜色数的增长率猜想，并把每个非平凡四项等差数列至少三种颜色写入同一个命题。"
+        }
+      }
+    }
+  }
 }
